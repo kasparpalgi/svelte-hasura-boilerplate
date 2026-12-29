@@ -8,7 +8,6 @@ After cloning, run these once to set up your environment:
 
 ```sh
 npm i                            # install dependencies
-npx playwright install chromium  # Chromium for Vitest component tests + Playwright E2E
 npm install -g hasura-cli        # Hasura CLI for migrations, metadata, console
 ```
 
